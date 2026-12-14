@@ -2,7 +2,7 @@
 
 Game bắn góc nhìn thứ nhất 3D chạy trên trình duyệt. Bạn là lập trình viên trực đêm go-live: bàn phím cơ và chuột là vũ khí, các câu lệnh (`hotfix()`, `git push -f`, `rm -rf /`, `SELECT * FROM bugs`…) là phép thuật.
 
-- 10 sprint, 10 boss: PM, Khách hàng, Hệ thống Legacy, Hacker, Bot AI tự code, Sếp, Lịch họp, Hoá đơn Cloud, Merge Conflict, Tổng giám đốc
+- 20 sprint, 20 boss: PM, Khách hàng, Hệ thống Legacy, Hacker, Bot AI tự code, Sếp, Lịch họp, Hoá đơn Cloud, Merge Conflict, Tổng giám đốc, MC Team Building, Ứng viên 15 năm kinh nghiệm, Máy pha cà phê hỏng, Máy in tầng 3, Mèo của Sếp, Moderator, Bug múi giờ, Giám khảo Hackathon, Đồng nghiệp troll, Ông Táo
 - Mỗi sprint nhận một vũ khí mới (bàn phím, chuột…), nhấn E để đổi
 - 4 mức độ khó: Intern, Developer, Senior, On-call 3AM
 - Sau mỗi boss: Performance Review, chọn thưởng KPI/OKR hoặc lệnh mới
