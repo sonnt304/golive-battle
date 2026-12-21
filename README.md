@@ -24,3 +24,9 @@ Mở `index.html` trong trình duyệt, hoặc bản GitHub Pages của repo. C�
 | Esc | Tạm dừng |
 
 Một file HTML duy nhất, dùng three.js r128 từ CDN.
+
+## Hiệu năng
+
+- Đồ vật tĩnh của mỗi màn được gộp theo vật liệu khi dựng màn, nên số lệnh vẽ mỗi khung chỉ còn khoảng 100 thay vì 300–600.
+- Khi máy không giữ được khoảng 44 fps, game tự hạ độ phân giải vẽ (tối thiểu 0.7) và tăng lại khi máy rảnh.
+- Thêm `?fps` vào cuối địa chỉ (ví dụ `index.html?fps`) để xem fps, tỉ lệ độ phân giải và số lệnh vẽ ở góc phải dưới.
