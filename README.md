@@ -25,6 +25,12 @@ Mở `index.html` trong trình duyệt, hoặc bản GitHub Pages của repo. C�
 
 Một file HTML duy nhất, dùng three.js r128 từ CDN.
 
+## Boss
+
+- Các boss người được dựng từ khối bo tròn trên một bộ khung xương (hông, lưng, cổ, vai, khuỷu, gối), nên biết đi, ném, đập, giật lùi khi trúng đòn, quỵ gối và ngã ngửa khi bị hạ.
+- Các boss đồ vật (máy in, máy pha cà phê, lịch họp, hoá đơn, đồng hồ, máy Legacy) có thêm tay chân hoạt hình; Bot AI là người máy; Ông Táo ngồi trên cá chép bay.
+- Hitbox, tốc độ và các đòn đánh giữ nguyên như cũ.
+
 ## Hiệu năng
 
 - Đồ vật tĩnh của mỗi màn được gộp theo vật liệu khi dựng màn, nên số lệnh vẽ mỗi khung chỉ còn khoảng 100 thay vì 300–600.
